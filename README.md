@@ -113,7 +113,7 @@
 ## 🧩 LeetCode
 
 <p align="center">
-  <a href="https://leetcode.com/u/kishankumar1047/">
+  <a href="https://leetcode.com/u/Arjun_kishan/">
     <img src="https://leetcard.jacoblin.cool/kishankumar1047?theme=dark&font=Baloo&ext=heatmap" alt="LeetCode stats" />
   </a>
 </p>
