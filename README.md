@@ -114,11 +114,15 @@
 
 <p align="center">
   <a href="https://leetcode.com/u/Arjun_kishan/">
-    <img src="https://leetcard.jacoblin.cool/kishankumar1047?theme=dark&font=Baloo&ext=heatmap" alt="LeetCode stats" />
+    <img src="https://leetcard.jacoblin.cool/Arjun_kishan?theme=dark&font=Baloo&ext=heatmap" alt="LeetCode Stats" />
   </a>
 </p>
 
----
+<p align="center">
+  <a href="https://leetcode.com/u/Arjun_kishan/">
+    <img src="https://img.shields.io/badge/LeetCode-Arjun__kishan-orange?style=for-the-badge&logo=leetcode&logoColor=white" />
+  </a>
+</p>
 
 ## 🤝 Let's Connect
 
